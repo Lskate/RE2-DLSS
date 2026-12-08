@@ -1,0 +1,12 @@
+# The patch must keep its exact bytes: it is applied to REFramework checked out without line-end conversion
+*.patch -text
+# Batch files need CRLF; the PowerShell scripts carry a UTF-8 BOM, which git keeps as it is
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.txt text eol=crlf
+*.md text
+*.cpp text
+*.hlsl text
+*.rc text
+*.ini text eol=crlf

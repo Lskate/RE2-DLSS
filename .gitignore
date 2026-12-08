@@ -1,0 +1,19 @@
+# Everything in this folder stays local unless it is listed below: backups of game files, builds, downloaded
+# tools, the REFramework and DLSS SDK sources (scripts\get_sources.ps1 downloads them), screenshots, notes.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/THIRD_PARTY_NOTICES.md
+!/docs/
+!/installer/
+!/patches/
+!/plugin/
+!/scripts/
+/scripts/*
+!/scripts/find_tools.cmd
+!/scripts/build_ref.cmd
+!/scripts/build_plugin.cmd
+!/scripts/get_sources.ps1
+!/scripts/make_release.ps1
