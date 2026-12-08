@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This license covers the source code in this repository (the installer, the scripts, the DLSS backend in
-plugin/ and this project's own changes in patches/). It does not cover third-party components:
-
-* REFramework, including the code that patches/REFramework-re2-dlss.patch carries over from it, is
-  Copyright (c) 2019 praydog and licensed under the MIT License (see THIRD_PARTY_NOTICES.md).
-* PDPerfPlugin.dll contains object code of the NVIDIA NGX SDK (nvsdk_ngx_s.lib), and nvngx_dlss.dll is
-  NVIDIA's DLSS runtime. Both are governed by the NVIDIA RTX SDKs license, not by the MIT License. The
-  NVIDIA SDK is not included in this repository.

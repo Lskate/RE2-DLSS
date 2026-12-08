@@ -1,5 +1,14 @@
 # Third-party notices
 
+The MIT License in `LICENSE` covers the source code in this repository (the installer, the scripts, the DLSS
+backend in `plugin/` and this project's own changes in `patches/`). It does not cover third-party components:
+
+* REFramework, including the code that `patches/REFramework-re2-dlss.patch` carries over from it, is
+  Copyright (c) 2019 praydog and licensed under the MIT License (below).
+* `PDPerfPlugin.dll` contains object code of the NVIDIA NGX SDK (`nvsdk_ngx_s.lib`), and `nvngx_dlss.dll` is
+  NVIDIA's DLSS runtime. Both are governed by the NVIDIA RTX SDKs license, not by the MIT License. The
+  NVIDIA SDK is not included in this repository.
+
 ## REFramework
 
 `dinput8.dll` is a build of REFramework (https://github.com/praydog/REFramework, commit
